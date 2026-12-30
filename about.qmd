@@ -21,5 +21,5 @@ Refbank is an open repository of conversation data from such iterated referentia
   
 Data are available under a [CC-BY-NC](https://creativecommons.org/public-domain/cc-by-nc/) license.
 
-Contact [refbank-contact@stanford.edu](refbank-contact@stanford.edu) with any questions or to contribute data. 
+Contact [refbank-contact@stanford.edu](mailto:refbank-contact@stanford.edu) with any questions or to contribute data. 
 
